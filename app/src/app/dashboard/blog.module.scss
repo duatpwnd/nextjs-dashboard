@@ -1,0 +1,11 @@
+.blog-container {
+    padding: 20px;
+    .li {
+        color: blue;
+        border-bottom: 1px solid black;
+        padding: 20px;
+    }
+    span:not(:last-child) {
+        margin-right: 20px;
+    }
+}

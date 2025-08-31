@@ -1,0 +1,17 @@
+.base-input {
+    width: 100%;
+    &-small {
+        padding: 10px;
+        font-size: 10px;
+    }
+
+    &-medium {
+        padding: 12px;
+        font-size: 12px;
+    }
+
+    &-large {
+        padding: 14px;
+        font-size: 14px;
+    }
+}
